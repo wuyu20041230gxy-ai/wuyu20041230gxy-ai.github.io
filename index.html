@@ -304,6 +304,14 @@
     .reveal{ opacity:1; transform:none; transition:none; }
     .work{ transition:none; }
   }
+
+    /* photo collage layout fix */
+    .work.wide .thumb.collage{ aspect-ratio:16/10 !important; }
+    .collage-grid{ gap:8px; }
+    .collage-grid .cell{ border-radius:10px; }
+    .collage-grid .cell img{ object-position:center 18%; }
+    .collage-grid .cell:first-child img{ object-position:center 30%; }
+    @media (max-width:640px){ .work.wide .thumb.collage{ aspect-ratio:4/3 !important; } }
 </style>
 </head>
 <body>
